@@ -198,11 +198,3 @@ python -m pip install -r requirements.txt
 | Average precision | 0.9980 | 0.7448 |
 
 Точные значения и прогноз каждого тестового изображения находятся в [reports/test_metrics.json](reports/test_metrics.json) и [reports/test_predictions.csv](reports/test_predictions.csv).
-
-![Матрица ошибок и precision-recall](reports/test_evaluation.png)
-
-![Кривые обучения](reports/learning_curve.png)
-
-На validation достигнуто 100% по обеим меткам. Это **не доказывает отсутствие переобучения**: validation мала, датасет визуально ограничен, а похожие сцены могут пересекать выборки. Нулевое число пропусков на 108 положительных изображениях также не означает, что пропусков не будет на новых данных.
-
- README.
